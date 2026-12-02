@@ -1,0 +1,85 @@
+COMMANDER:
+1 Elda, Conjurer of Spectacle
+
+MAINBOARD:
+1 Abundant Countryside
+1 All-Fates Stalker
+1 Alms Collector
+1 Ancient Ziggurat
+1 Anticausal Vestige
+1 Archivist of Oghma
+1 Artisan of Kozilek
+1 Avatar of Growth
+1 Avatar's Wrath
+1 Bear Umbra
+1 Beast Whisperer
+1 Beastcaller Savant
+1 Birds of Paradise
+1 Bountiful Promenade
+1 Breaker of Creation
+1 Canopy Vista
+1 Castle Garenbrig
+1 Cityscape Leveler
+1 Command Tower
+1 Conduit of Ruin
+1 Decimator of the Provinces
+1 Delney, Streetwise Lookout
+1 Desolation Twin
+1 Devourer of Destiny
+1 Disciple of Freyalise
+1 Eagle of Deliverance
+1 Eldrazi Temple
+1 Emergence Zone
+1 Emeritus of Truce
+1 Emrakul, the Exigent Doom
+1 Eye of Ugin
+1 Fanatic of Rhonas
+1 Flayer of Loyalties
+11 Forest
+1 Foundation Breaker
+1 Golden Guardian
+1 Guardian of Faith
+1 Haywire Mite
+1 Heartwood Storyteller
+1 Idol of Oblivion
+1 It That Betrays
+1 Joined Researchers
+1 Liberator, Urza's Battlethopter
+1 Lucy MacLean, Positively Armed
+1 Nesting Dovehawk
+1 Nightshade Dryad
+1 Overgrown Farmland
+1 Palladium Myr
+5 Plains
+1 Radagast of Rhosgobel
+1 Razorverge Thicket
+1 Roaming Throne
+1 Rootborn Defenses
+1 Rumor Gatherer
+1 Selfless Safewright
+1 Selfless Spirit
+1 Shaman of Forgotten Ways
+1 Shrine of the Forsaken Gods
+1 Silverquill Lecturer
+1 Simulacrum Shaper
+1 Sire of Seven Deaths
+1 Skittering Cicada
+1 Slippery Bogbonder
+1 Somberwald Sage
+1 Sowing Mycospawn
+1 Spawnbed Protector
+1 Studious First-Year
+1 Sundering Growth
+1 Sunpearl Kirin
+1 Sunpetal Grove
+1 Temple Garden
+1 Thief of Existence
+1 Troop of Ponies
+1 Twins of Discord
+1 Ugin, the Ineffable
+1 Vedalken Orrery
+1 Vivien, Champion of the Wilds
+1 Wandering Archaic
+5 Wastes
+1 Windswept Heath
+1 Witch Enchanter

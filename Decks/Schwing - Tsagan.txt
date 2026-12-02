@@ -1,0 +1,113 @@
+1 Tsagan, Raider Warlord (MBC) 53
+1 Abigale, Eloquent First-Year (ECL) 204
+1 Ainok Strike Leader (TDC) 11
+1 Ajani's Anguish (FRA) 72
+1 Akroma's Will (CMR) 3
+1 Alesha, Who Laughs at Fate (FDN) 115
+1 All-Out Assault (TDM) 167
+1 Anguished Unmaking (TRC) 472
+1 Arcane Signet (C20) 237
+1 Archetype of Aggression (BNG) 88
+1 Archetype of Courage (BNG) 4
+1 Arena of Glory (MH3) 215
+1 Arid Mesa (MH2) 244
+1 Aurelia, the Warleader (FDN) 651
+1 Battlefield Forge (C21) 278
+1 Battlefield Raptor (KHM) 3
+1 Blade Historian (STX) 165
+1 Blood Crypt (TRK) 278
+1 Bloodstained Mire (MH3) 216
+1 Boros Charm (C13) 179
+1 Boros Signet (C15) 247
+1 Breena, the Demagogue (OTC) 217
+1 Brightclimb Pathway / Grimclimb Pathway (ZNR) 259
+1 Castle Embereth (ONC) 150
+1 Caves of Koilos (C20) 262
+1 Chaos Warp (PLST) DRC-48
+1 Chaplain of Alms / Chapel Shieldgeist (MID) 13
+1 Chivalric Alliance (MOC) 11
+1 Clifftop Retreat (DMR) 241
+1 Combat Celebrant (TRC) 451
+1 Command Tower (ELD) 333
+1 Dawn's Truce (BLB) 9
+1 Dolmen Gate (PLST) LRW-256
+1 Dragonskull Summit (WHO) 272
+1 Drana, Liberator of Malakir (NCC) 248
+1 Eiganjo, Seat of the Empire (NEO) 268
+1 Embercleave (PELD) 120p
+1 Exotic Orchard (C19) 242
+1 Far Fortune, End Boss (DFT) 203
+1 Fell the Profane / Fell Mire (MH3) 244
+1 Fervent Champion (PELD) 124p
+1 Flare of Fortitude (MH3) 26
+1 Flawless Maneuver (FRC) 25
+1 Full Throttle (DFT) 127
+1 General Thunderbolt Ross (MSC) 595
+1 Godless Shrine (TRK) 285
+1 Goldhound (SNC) 108
+1 Ingris Stingerquill (FRA) 137
+1 Iroas, God of Victory (C16) 205
+1 Isolated Chapel (LCC) 337
+1 Isshin, Two Heavens as One (NEO) 224
+1 Karlach, Fury of Avernus (CLB) 186
+1 Kinscaer Sentry (ECL) 22
+1 Knight of the White Orchid (MOC) 193
+1 Kwende, Pride of Femeref (DOM) 25
+1 Legion Leadership / Legion Stronghold (MH3) 255
+1 Legion Loyalist (GTC) 97
+1 Leonin Surveyor (DFT) 18
+1 Lightning Greaves (TRC) 496
+1 Lightning, Army of One (FIN) 233
+1 Luxury Suite (MSC) 252
+1 Marsh Flats (MM3) 239
+1 Mask of Memory (PLST) C14-249
+1 Minas Tirith (LTR) 256
+2 Mountain (J25) 90
+1 Needleverge Pathway / Pillarverge Pathway (ZNR) 263
+1 Odric, Lunarch Marshal (PLST) SOI-31
+1 Path to Exile (2XM) 25
+3 Plains (CM2) 285
+1 Plaza of Heroes (MSC) 255
+1 Prismatic Vista (MH1) 244
+1 Raphael, the Nightwatcher (TMT) 103
+1 Relentless Assault (CMR) 416
+1 Rograkh, Son of Rohgahh (CMR) 197
+1 Sacred Foundry (TRK) 295
+1 Samut, Hazoret's Champion (FRA) 251
+1 Savai Triome (PIKO) 253p
+1 Smellerbee, Rebel Fighter (TLE) 125
+1 Sol Ring (PLST) C18-222
+1 Spectator Seating (MSC) 268
+1 Sulfurous Springs (FRC) 85
+2 Swamp (J25) 89
+1 Swiftblade Vindicator (GRN) 203
+1 Swiftfoot Boots (TRC) 501
+1 Swords to Plowshares (VOC) 99
+1 Talisman of Conviction (PIP) 243
+1 Talisman of Hierarchy (LCC) 315
+1 Talisman of Indulgence (SCD) 282
+1 Thalia, Heretic Cathar (INR) 44
+1 The Speed Demon (DFT) 105
+1 Titania, Proud Pummeler (MSC) 62
+1 Tymna the Weaver (PZ2) 44
+1 Vault of Champions (TRC) 576
+1 Verdant Catacombs (MH2) 260
+1 Voice of Victory (TDM) 33
+1 Windswept Heath (MH3) 235
+
+SIDEBOARD:
+1 Ankle Shanker (KTK) 164
+1 Connecting the Dots (MKM) 118
+1 Danitha Capashen, Paragon (J22) 168
+1 Duelist's Heritage (TRC) 422
+1 Flowering of the White Tree (LTR) 15
+1 Light Up the Stage (CLU) 140
+1 Mirran Crusader (PLST) MM2-25
+1 Painful Truths (C20) 134
+1 Professional Face-Breaker (TRC) 453
+1 Silverblade Paladin (AVR) 36
+1 Tocasia's Welcome (BRO) 30
+1 True Conviction (C14) 93
+1 Valakut Awakening / Valakut Stoneforge (ZNR) 174
+1 Warleader's Call (TRC) 483
+1 Wheel of Fortune (3ED) 185

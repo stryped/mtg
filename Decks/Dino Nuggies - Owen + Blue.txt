@@ -1,0 +1,114 @@
+1 Blue, Loyal Raptor (REX) 8
+1 Owen Grady, Raptor Trainer (REX) 16
+1 Agonasaur Rex (DFT) 151
+1 Arcane Signet (TDC) 105
+1 Barkchannel Pathway / Tidechannel Pathway (KHM) 290
+1 Beast Within (LTC) 234
+1 Belligerent Yearling (LCI) 133
+1 Birds of Paradise (MSC) 170
+1 Bonehoard Dracosaur (LCI) 134
+1 Botanical Sanctum (OTJ) 267
+1 Breeding Pool (EOE) 251
+1 Cavern of Souls (UMA) 237
+1 Command Tower (REX) 26
+1 Commune with Dinosaurs (XLN) 181
+1 Contest of Claws (LCC) 12
+1 Copperline Gorge (ONE) 249
+1 Cresting Mosasaurus (REX) 2
+1 Curious Altisaur (LCC) 90
+1 Deflecting Swat (C20) 50
+1 Devil Dinosaur (MSC) 719
+1 Dreamroot Cascade (VOW) 262
+1 Earthshaker Dreadmaw (LCI) 183
+1 Etali, Primal Conqueror / Etali, Primal Sickness (MOM) 137
+1 Etali, Primal Storm (FDN) 329
+1 Farseek (LCC) 242
+9 Forest (REX) 25
+1 Garruk's Uprising (M21) 186
+1 Ghalta, Primal Hunger (FDN) 335
+1 Ghalta, Stampede Tyrant (LCI) 326
+1 Herald's Horn (TRC) 493
+1 Heroic Intervention (CMM) 295
+1 Hinterland Harbor (LTC) 317
+1 Hulking Raptor (LCI) 191
+1 Hunting Velociraptor (REX) 4
+1 Intrepid Paleontologist (LCI) 381
+2 Island (REX) 22
+1 Itzquinth, Firstborn of Gishath (LCI) 331
+1 Ixalli's Lorekeeper (LCI) 194
+1 Karplusan Forest (DMU) 250
+1 Keruga, the Macrosage (IKO) 225
+1 Ketria Triome (IKO) 310
+1 Kindred Discovery (CLB) 81
+1 Misty Rainforest (MH2) 250
+1 Moon-Boy, Dino Rider (MSC) 563
+2 Mountain (REX) 24
+1 Nature's Lore (DMR) 170
+1 Otepec Huntmaster (XLN) 153
+1 Overwhelming Stampede (C14) 208
+1 Palani's Hatcher (LCI) 237
+1 Poetic Ingenuity (LCI) 161
+1 Pongify (TDC) 160
+1 Pugnacious Hammerskull (LCI) 328
+1 Quartzwood Crasher (IKO) 201
+1 Rapid Hybridization (BLC) 111
+1 Ravenous Tyrannosaurus (REX) 18
+1 Regisaur Alpha (XLN) 227
+1 Rejuvenating Springs (MSC) 260
+1 Return of the Wildspeaker (PELD) 172p
+1 Ripjaw Raptor (XLN) 203
+1 Rockfall Vale (FRA) 186
+1 Rootbound Crag (XLN) 256
+1 Runic Armasaur (M19) 200
+1 Savage Order (REX) 6
+1 Scalding Tarn (MH2) 254
+1 Scion of Calamity (LCC) 93
+1 Sink into Stupor / Soporific Springs (MH3) 241
+1 Sol Ring (ECC) 57
+1 Song of the Dryads (CMM) 324
+1 Spire Garden (TMC) 75
+1 Spirebluff Canal (OTJ) 270
+1 Steam Vents (TRK) 298
+1 Stomping Ground (TRK) 299
+1 Sulfur Falls (PIP) 294
+1 Swan Song (LTC) 197
+1 Temur Ascendancy (KTK) 207
+1 The Great Henge (ELD) 161
+1 The Ozolith (IKO) 237
+1 Thrashing Brontodon (RIX) 148
+1 Thunderherd Migration (RIX) 149
+1 Topiary Stomper (SNC) 160
+1 Training Center (TRC) 572
+1 Tranquil Frillback (MAT) 164
+1 Trumpeting Carnosaur (LCI) 324
+1 Urza's Incubator (DMR) 239
+1 Vastwood Fortification / Vastwood Thicket (ZNR) 216
+1 Vaultborn Tyrant (BIG) 85
+1 Welcome to . . . / Jurassic Park (REX) 7
+1 Wooded Foothills (KTK) 249
+1 Wrathful Raptors (LCC) 88
+1 Yavimaya Coast (DMU) 261
+
+SIDEBOARD:
+1 Agent's Toolkit (NCC) 66
+1 Arcane Denial (PLST) CMA-30
+1 Chaos Warp (C19) 136
+1 Craterhoof Behemoth (MM3) 122
+1 Dino DNA (REX) 20
+1 Guardian Project (TRC) 463
+1 Invigorating Hot Spring (NEO) 223
+1 Life Finds a Way (REX) 5
+1 Marauding Raptor (PLST) M20-150
+1 Master Chef (CLB) 241
+1 Nature's Claim (PLST) IMA-177
+1 Nesting Grounds (NCC) 418
+1 Rampaging Ferocidon (SPG) 8
+1 Rampaging Raptor (MOM) 160
+1 Rhythm of the Wild (RNA) 201
+1 Scytheclaw Raptor (LCI) 323
+1 Skyshroud Claim (BBD) 213
+1 Swiftfoot Boots (M12) 219
+1 Tamiyo's Safekeeping (FDC) 233
+1 Three Visits (CLB) 837
+1 Tyrranax Rex (ONE) 189
+1 Tyvar's Stand (ONE) 190

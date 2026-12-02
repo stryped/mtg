@@ -1,0 +1,168 @@
+1 Ikra Shidiqi, the Usurper (TDC) 100
+1 Sakashima of a Thousand Faces (CMR) 89
+1 Abundant Growth (PLST) EMA-156
+1 Alter Reality (TOR) 22
+1 Arcane Signet (C20) 237
+1 Bala Ged Recovery / Bala Ged Sanctuary (ZNR) 180
+1 Barkchannel Pathway / Tidechannel Pathway (KHM) 251
+1 Bayou (VMA) 293
+1 Beast Whisperer (C20) 167
+1 Birds of Paradise (MSC) 170
+1 Bloom Tender (PLST) EVE-66
+1 Breeding Pool (EOE) 251
+1 Cackling Counterpart (INR) 55
+1 Chord of Calling (2XM) 158
+1 Chromatic Orrery (M21) 228
+1 Clearwater Pathway / Murkwater Pathway (ZNR) 260
+1 Clever Impersonator (C19) 82
+1 Clone (M11) 49
+1 Clone Legion (NCC) 215
+1 Command Tower (MSC) 233
+1 Consult the Star Charts (EOE) 51
+1 Copycrook (MH3) 55
+1 Cryptolith Rite (SOI) 200
+1 Crystal Spray (SLD) 2152
+1 Cultivate (AFC) 155
+1 Darkbore Pathway / Slitherbore Pathway (KHM) 254
+1 Deathcap Glade (SOS) 253
+1 Demonic Tutor (PLST) DDC-49
+1 Diabolic Intent (BRO) 89
+1 Dig Through Time (UMA) 50
+1 Disciple of Freyalise / Garden of Freyalise (MH3) 250
+1 Double Major (STX) 179
+1 Dreamroot Cascade (SOS) 254
+1 Dryad of the Ilysian Grove (PLST) THB-169
+1 Evil Twin (ISD) 212
+1 Extravagant Replication (DSC) 117
+1 Fanatic of Rhonas (MH3) 152
+1 Farseek (PLST) C17-149
+1 Fated Infatuation (BNG) 39
+1 Fell the Profane / Fell Mire (MH3) 244
+1 Finale of Devastation (SLD) 2680
+1 Flesh Duplicate (WHO) 44
+1 Flooded Grove (TDC) 364
+3 Forest (WAR) 262
+1 Frantic Search (TLE) 159
+1 Garruk, Primal Hunter (C19) 167
+1 Garruk's Uprising (PLST) M21-186
+1 Gigantoplasm (C15) 11
+1 Glamerdye (EVE) 21
+1 Glasspool Mimic / Glasspool Shore (ZNR) 60
+1 Greater Good (MSC) 174
+1 Green Sun's Zenith (2X2) 150
+1 Growing Rites of Itlimoc / Itlimoc, Cradle of the Sun (XLN) 191
+1 Heroic Intervention (CMM) 295
+1 Hexhaven Invigorator (FRA) 106
+1 High Tide (DMR) 54
+1 Hunter's Insight (C20) 178
+1 Hunter's Prowess (SCD) 192
+1 Imperial Seal (2X2) 354
+1 Irenicus's Vile Duplication (CLB) 78
+3 Island (THS) 237
+1 Karametra's Acolyte (THS) 160
+1 Khalni Hydra (ROE) 192
+1 Kiora's Follower (PLST) DDO-52
+1 Kodama's Reach (UMA) 171
+1 Leyline of Abundance (M20) 179
+1 Life's Legacy (M15) 183
+1 Lim-Dûl's Vault (MB2) 87
+1 Malakir Rebirth / Malakir Mire (ZNR) 111
+1 Mirage Mockery (ONC) 22
+1 Mirror Image (M19) 61
+1 Mirrorhall Mimic / Ghastly Mimicry (VOW) 68
+1 Misty Rainforest (MH2) 250
+1 Momentous Fall (JMP) 411
+1 Morphic Pool (CLB) 357
+1 Multiversal Passage (SPM) 180
+1 Multiversal Recruitment (MSC) 629
+1 Mystical Tutor (DMR) 289
+1 Narset's Reversal (TDC) 92
+1 Natural Order (STA) 54
+1 Nature's Lore (MKC) 178
+1 Noxious Revival (MB2) 70
+1 Nykthos, Shrine to Nyx (PLST) THS-223
+1 Nyxbloom Ancient (PTHB) 190p
+1 Once Upon a Time (ELD) 169
+1 Opulent Palace (ECC) 157
+1 Overgrown Tomb (RTR) 243
+1 Phantasmal Image (AFC) 89
+1 Phyrexian Metamorph (PLST) NPH-42
+1 Phyrexian Obliterator (ONE) 105
+1 Polluted Delta (MH3) 224
+1 Primalcrux (EVE) 73
+1 Prismatic Omen (WOT) 60
+1 Progenitor Mimic (2XM) 212
+1 Quantum Misalignment (MSC) 152
+1 Quasiduplicate (RVR) 55
+1 Rally the Galadhrim (LTC) 499
+1 Rampant Growth (PLST) DDS-48
+1 Reap (TMP) 247
+1 Reclaim (ORI) 195
+1 Reflecting Pool (CLB) 358
+1 Rejuvenating Springs (MSC) 260
+1 Return of the Wildspeaker (C21) 205
+1 Revitalizing Repast / Old-Growth Grove (MH3) 256
+1 Rishkar's Expertise (NCC) 306
+1 Rite of Replication (C21) 128
+1 Sakashima the Impostor (PLST) SOK-53
+1 Sakashima's Student (PCA) 24
+1 Sakashima's Will (CMR) 91
+1 Sakura-Tribe Elder (PLST) C18-160
+1 Sea Gate Restoration / Sea Gate, Reborn (ZNR) 76
+1 See Double (MOM) 77
+1 Selvala, Heart of the Wilds (JMP) 429
+1 Shipwreck Marsh (INR) 284
+1 Sink into Stupor / Soporific Springs (MH3) 241
+1 Sleight of Mind (ICE) 99
+1 Sol Ring (PLST) C18-222
+1 Solve the Equation (STX) 54
+1 Soul's Majesty (NEC) 131
+1 Spark Double (RVR) 62
+1 Spectral Shift (5DN) 37
+1 Spellseeker (CMM) 120
+1 Stunt Double (PLST) CN2-38
+1 Sunken Ruins (2XM) 326
+2 Swamp (MSH) 291
+1 Swan Song (THS) 65
+1 Swirl the Mists (CHK) 94
+1 Sylvan Library (DMR) 179
+1 Talisman of Curiosity (PIP) 245
+1 Talisman of Dominance (E01) 90
+1 Talisman of Resilience (DSC) 255
+1 Tangled Florahedron / Tangled Vale (ZNR) 211
+1 Taskmaster, Mercenary Mimic (MSH) 232
+1 Tempt with Reflections (C13) 60
+1 Thassa's Oracle (PTHB) 73p
+1 The Great Henge (CMM) 294
+1 Three Visits (WHO) 235
+1 Tribute to the World Tree (MOM) 211
+1 Tropical Island (VMA) 321
+1 Twilight Mire (SOC) 418
+1 Twincast (M10) 78
+1 Undercover Operative (SNC) 63
+1 Underground Sea (VMA) 323
+1 Undergrowth Stadium (TMC) 80
+1 Vampiric Tutor (DMR) 314
+1 Veil of Summer (PLST) M20-198
+1 Verdant Catacombs (MH2) 260
+1 Vizier of Many Faces (AKH) 74
+1 Watery Grave (PEOE) 261p
+1 Wishclaw Talisman (ELD) 110
+1 Worldly Tutor (DMR) 353
+1 Yavimaya, Cradle of Growth (MH2) 261
+1 Zagoth Triome (IKO) 259
+
+SIDEBOARD:
+1 Altar of Dementia (MH1) 218
+1 Biovisionary (GTC) 146
+1 Cut Your Losses (SNC) 38
+1 Delighted Halfling (HOC) 25
+1 Guardian Project (RNA) 130
+1 Magical Hack (5ED) 101
+1 Mirror-Mad Phantasm (ISD) 68
+1 Mystic Remora (ICE) 87
+1 Ominous Seas (IKO) 61
+1 Reyhan, Last of the Abzan (CM2) 13 *F*
+1 Trait Doctoring (DGM) 18
+1 Traumatize (M11) 77
+1 Volrath, the Shapestealer (C19) 51 *F*
